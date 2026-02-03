@@ -1,0 +1,15 @@
+{
+    "title": "Quotation",
+    "subtitle": "Start Project",
+    "form_name": "Name / Signature",
+    "form_email": "Email Address",
+    "form_type": "Project Type",
+    "form_desc": "Project Specifications",
+    "form_send": "Send Requirement",
+    "success": "Order received. Processing...",
+    "types": ["Residential", "Industrial", "Structural", "Other"],
+    "error_name": "Name is required",
+    "error_email": "Invalid email format",
+    "error_desc": "Minimum 10 technical characters",
+    "error_type": "Select project category"
+}

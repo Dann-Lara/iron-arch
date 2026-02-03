@@ -1,0 +1,15 @@
+{
+    "title": "Cotización",
+    "subtitle": "Iniciar Proyecto",
+    "form_name": "Nombre / Firma",
+    "form_email": "Correo Electrónico",
+    "form_type": "Tipo de Obra",
+    "form_desc": "Especificaciones del Proyecto",
+    "form_send": "Enviar Requerimiento",
+    "success": "Orden recibida. Procesando...",
+    "types": ["Residencial", "Industrial", "Estructural", "Otro"],
+    "error_name": "Nombre requerido",
+    "error_email": "Formato de correo inválido",
+    "error_desc": "Mínimo 10 caracteres técnicos",
+    "error_type": "Seleccione categoría de obra"
+  }
